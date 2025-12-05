@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Kasi Wasi Mobile",
+    "slug": "kasi-wasi-mobile",
+    "version": "1.0.1",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/images/logo2.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/logo2.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logo2.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.cypsolabs_23.kasiwasimobile"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2a59f7e2-3325-48d5-9964-cc095d51055a"
+      }
+    }
+  }
+}
